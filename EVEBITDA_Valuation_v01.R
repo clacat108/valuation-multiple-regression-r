@@ -33,10 +33,11 @@ print(pred)
 implied_multiple <- as.numeric(pred[1])
 cat("\nImplied EV/EBITDA multiple:", round(implied_multiple, 2), "\n")
 
-# --- 5) Implied Enterprise Value (optional) ---
+# --- 5) Implied Enterprise Value and Equity Value (optional) ---
 target_ebitda <- 62.3  # <-- EBITDA in €m (example). Replace with real value.
 implied_ev <- implied_multiple * target_ebitda
 cat("Implied Enterprise Value (€m):", round(implied_ev, 2), "\n")
 net_debt <- 111
 implied_w <- implied_ev - net_debt
 cat("Implied Equity Value (€m):", round(implied_w, 2), "\n")
+
